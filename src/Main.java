@@ -17,7 +17,7 @@ public class Main {
             System.out.println("0 - Sair");
             System.out.println("Qual opção deseja?");
             int opcao = sc.nextInt();
-            if (opcao < 0 || opcao > 4){
+            if (opcao < 0 || opcao > 4) {
                 System.out.println("Opção inválida!");
                 System.out.println("Tente novamente");
             }
@@ -35,6 +35,24 @@ public class Main {
                         double num2 = sc.nextDouble();
                         double resultado = num1 + num2;
                         System.out.printf("O resultado da adição é: %.2f\n", resultado);
+
+
+                    } else {
+                        System.out.println("Operação finalizada");
+                    }
+                    break;
+
+                case 2:
+                    System.out.println("Sua escolha foi SUBTRAÇÃO, Deseja prosseguir? (S/N)");
+                    sc.nextLine();
+                    prosseguir = sc.nextLine().toUpperCase();
+                    if (prosseguir.equalsIgnoreCase("S")) {
+                        System.out.println("Digite o 1º número:");
+                        double num1 = sc.nextDouble();
+                        System.out.println("Digite o 2º número:");
+                        double num2 = sc.nextDouble();
+                        double resultado = num1 - num2;
+                        System.out.printf("O resultado da subtração é: %.2f\n", resultado);
 
                     } else {
                         System.out.println("Operação finalizada");
