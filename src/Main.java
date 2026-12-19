@@ -58,6 +58,22 @@ public class Main {
                         System.out.println("Operação finalizada");
                     }
                     break;
+                case 3:
+                    System.out.println("Sua escolha foi MULTIPLICAÇÃO, Deseja prosseguir? (S/N)");
+                    sc.nextLine();
+                    prosseguir = sc.nextLine().toUpperCase();
+                    if (prosseguir.equalsIgnoreCase("S")) {
+                        System.out.println("Digite o 1º número:");
+                        double num1 = sc.nextDouble();
+                        System.out.println("Digite o 2º número:");
+                        double num2 = sc.nextDouble();
+                        double resultado = num1 * num2;
+                        System.out.printf("O resultado da multiplicação é: %.2f\n", resultado);
+
+                    } else {
+                        System.out.println("Operação finalizada");
+                    }
+                    break;
             }
 
             System.out.println("Deseja voltar ao MENU DE OPERAÇÕES? (S/N)");
