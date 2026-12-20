@@ -20,6 +20,7 @@ public class Main {
             if (opcao < 0 || opcao > 4) {
                 System.out.println("Opção inválida!");
                 System.out.println("Tente novamente");
+                System.out.println("Tente novamente");
             }
 
 
