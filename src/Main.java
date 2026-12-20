@@ -20,73 +20,53 @@ public class Main {
             if (opcao < 0 || opcao > 4) {
                 System.out.println("Opção inválida!");
                 System.out.println("Tente novamente");
-                System.out.println("Tente novamente");
             }
 
 
+            double num1 = 0;
+            double num2 = 0;
+            double resultado = 0;
             switch (opcao) {
                 case 1:
-                    System.out.println("Sua escolha foi ADIÇÃO, Deseja prosseguir? (S/N)");
-                    sc.nextLine();
-                    String prosseguir = sc.nextLine().toUpperCase();
-                    if (prosseguir.equalsIgnoreCase("S")) {
-                        System.out.println("Digite o 1º número:");
-                        double num1 = sc.nextDouble();
-                        System.out.println("Digite o 2º número:");
-                        double num2 = sc.nextDouble();
-                        double resultado = num1 + num2;
-                        System.out.printf("O resultado da adição é: %.2f\n", resultado);
+                    System.out.println("Digite o 1º número:");
+                    num1 = sc.nextDouble();
+                    System.out.println("Digite o 2º número:");
+                    num2 = sc.nextDouble();
+                    resultado = num1 + num2;
+                    System.out.printf("O resultado da adição é: %.2f\n", resultado);
 
-
-                    } else {
-                        System.out.println("Operação finalizada");
-                    }
                     break;
-
                 case 2:
-                    System.out.println("Sua escolha foi SUBTRAÇÃO, Deseja prosseguir? (S/N)");
-                    sc.nextLine();
-                    prosseguir = sc.nextLine().toUpperCase();
-                    if (prosseguir.equalsIgnoreCase("S")) {
-                        System.out.println("Digite o 1º número:");
-                        double num1 = sc.nextDouble();
-                        System.out.println("Digite o 2º número:");
-                        double num2 = sc.nextDouble();
-                        double resultado = num1 - num2;
-                        System.out.printf("O resultado da subtração é: %.2f\n", resultado);
+                    System.out.println("Digite o 1º número:");
+                    num1 = sc.nextDouble();
+                    System.out.println("Digite o 2º número:");
+                    num2 = sc.nextDouble();
+                    resultado = num1 - num2;
+                    System.out.printf("O resultado da subtração é: %.2f\n", resultado);
 
-                    } else {
-                        System.out.println("Operação finalizada");
-                    }
                     break;
                 case 3:
-                    System.out.println("Sua escolha foi MULTIPLICAÇÃO, Deseja prosseguir? (S/N)");
-                    sc.nextLine();
-                    prosseguir = sc.nextLine().toUpperCase();
-                    if (prosseguir.equalsIgnoreCase("S")) {
-                        System.out.println("Digite o 1º número:");
-                        double num1 = sc.nextDouble();
-                        System.out.println("Digite o 2º número:");
-                        double num2 = sc.nextDouble();
-                        double resultado = num1 * num2;
-                        System.out.printf("O resultado da multiplicação é: %.2f\n", resultado);
-
-                    } else {
-                        System.out.println("Operação finalizada");
-                    }
-                    break;
+                    System.out.println("Digite o 1º número:");
+                    num1 = sc.nextDouble();
+                    System.out.println("Digite o 2º número:");
+                    num2 = sc.nextDouble();
+                    resultado = num1 * num2;
+                    System.out.printf("O resultado da multiplicação é: %.2f\n", resultado);
             }
+            System.out.println("Deseja voltar ao MENU DE OPERAÇÕES?");
+            System.out.println("1 - Sim");
+            System.out.println("2 - Não");
+            int opcaoVoltar = sc.nextInt();
+            //sc.nextLine();
 
-            System.out.println("Deseja voltar ao MENU DE OPERAÇÕES? (S/N)");
-            String opcaoVoltar = sc.nextLine().toUpperCase();
-            sc.nextLine();
+            if (opcaoVoltar == 1) {
+                System.out.println("Retornando...");
 
-            if (opcaoVoltar.equals("N")) {
-                repeticao = false;
+            } else if (opcaoVoltar == 2) {
                 System.out.println("Programa finalizado.");
+                repeticao = false;
             }
         }
-
         sc.close();
     }
 }
