@@ -8,6 +8,7 @@ public class Main {
         Scanner sc = new Scanner(System.in);
 
         boolean repeticao = true;
+
         while (repeticao) {
             System.out.println(" ----- CALCULADORA SIMPLES ----- ");
             System.out.println("1 - Adição");
@@ -62,6 +63,7 @@ public class Main {
                     resultado = num1 * num2;
                     System.out.printf("O resultado da multiplicação é: %.2f\n", resultado);
                     break;
+
                 case 4:
                     System.out.println("--DIVISÃO--");
                     System.out.println("Digite o 1º número:");
@@ -86,7 +88,7 @@ public class Main {
                 System.out.println("Programa finalizado.");
                 repeticao = false;
             }
-            sc.close();
         }
+        sc.close();
     }
 }
