@@ -17,47 +17,67 @@ public class Main {
             System.out.println("0 - Sair");
             System.out.println("Qual opção deseja?");
             int opcao = sc.nextInt();
+
             if (opcao < 0 || opcao > 4) {
                 System.out.println("Opção inválida!");
                 System.out.println("Tente novamente");
             }
-
-
+            
             double num1 = 0;
             double num2 = 0;
             double resultado = 0;
+
             switch (opcao) {
+                case 0:
+                    System.out.println("--SAIR--");
+                    System.out.println("Saindo do programa...");
+                break;
+
                 case 1:
+                    System.out.println("--ADIÇÃO--");
                     System.out.println("Digite o 1º número:");
                     num1 = sc.nextDouble();
                     System.out.println("Digite o 2º número:");
                     num2 = sc.nextDouble();
                     resultado = num1 + num2;
                     System.out.printf("O resultado da adição é: %.2f\n", resultado);
-
                     break;
+
                 case 2:
+                    System.out.println("--SUBTRAÇÃO--");
                     System.out.println("Digite o 1º número:");
                     num1 = sc.nextDouble();
                     System.out.println("Digite o 2º número:");
                     num2 = sc.nextDouble();
                     resultado = num1 - num2;
                     System.out.printf("O resultado da subtração é: %.2f\n", resultado);
-
                     break;
+
                 case 3:
+                    System.out.println("--MULTIPLICAÇÃO--");
                     System.out.println("Digite o 1º número:");
                     num1 = sc.nextDouble();
                     System.out.println("Digite o 2º número:");
                     num2 = sc.nextDouble();
                     resultado = num1 * num2;
                     System.out.printf("O resultado da multiplicação é: %.2f\n", resultado);
+                    break;
+                case 4:
+                    System.out.println("--DIVISÃO--");
+                    System.out.println("Digite o 1º número:");
+                    num1 = sc.nextDouble();
+                    System.out.println("Digite o 2º número:");
+                    num2 = sc.nextDouble();
+                    resultado = num1 / num2;
+                    System.out.printf("O resultado da divisão é: %.2f\n", resultado);
+                    break;
             }
+
             System.out.println("Deseja voltar ao MENU DE OPERAÇÕES?");
             System.out.println("1 - Sim");
             System.out.println("2 - Não");
             int opcaoVoltar = sc.nextInt();
-            //sc.nextLine();
+
 
             if (opcaoVoltar == 1) {
                 System.out.println("Retornando...");
@@ -66,7 +86,7 @@ public class Main {
                 System.out.println("Programa finalizado.");
                 repeticao = false;
             }
+            sc.close();
         }
-        sc.close();
     }
 }
