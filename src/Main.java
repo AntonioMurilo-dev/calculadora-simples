@@ -21,7 +21,7 @@ public class Main {
 
             if (opcao < 0 || opcao > 4) {
                 System.out.println("Opção inválida!");
-                System.out.println("Tente novamente");
+                System.out.println("Tente novamente!");
             }
             
             double num1 = 0;
@@ -73,20 +73,30 @@ public class Main {
                     resultado = num1 / num2;
                     System.out.printf("O resultado da divisão é: %.2f\n", resultado);
                     break;
+                default:
+                    System.out.println("Nenhuma operação selecionada!");
+                    break;
             }
 
-            System.out.println("Deseja voltar ao MENU DE OPERAÇÕES?");
-            System.out.println("1 - Sim");
-            System.out.println("2 - Não");
-            int opcaoVoltar = sc.nextInt();
+            boolean voltaMenu = true;
+            while (voltaMenu) {
+                System.out.println("Deseja voltar ao MENU DE OPERAÇÕES?");
+                System.out.println("1 - Sim");
+                System.out.println("2 - Não");
+                int opcaoVoltar = sc.nextInt();
 
 
-            if (opcaoVoltar == 1) {
-                System.out.println("Retornando...");
+                if (opcaoVoltar < 1 || opcaoVoltar > 2) {
+                    System.out.println("Opção inválida!");
+                } else if (opcaoVoltar == 1) {
+                    System.out.println("Retornando...");
+                    voltaMenu = false;
 
-            } else if (opcaoVoltar == 2) {
-                System.out.println("Programa finalizado.");
-                repeticao = false;
+                } else {
+                    System.out.println("Programa finalizado.");
+                    voltaMenu = false;
+                    repeticao = false;
+                }
             }
         }
         sc.close();
