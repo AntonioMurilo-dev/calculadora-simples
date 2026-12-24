@@ -20,4 +20,11 @@ Neste projeto estarei colocando em prática tudo aquilo que venho estudando sobr
    * if
    * else
    * else if
-   
+   * switch case
+
+Operações presentes na calculadora:
+- [x] Adição
+- [x] Subtração
+- [x] Mutiplicação
+- [x] Divisão
+
