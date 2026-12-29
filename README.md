@@ -28,3 +28,4 @@ Operações presentes na calculadora:
 - [x] Mutiplicação
 - [x] Divisão
 
+# Como utilizar ?
